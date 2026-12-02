@@ -1,0 +1,11 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+<?php
+echo 'My name is Thanakorn This is My fist PHP Program';
+echo 'Year 2';
+echo 'Major DST';
+?>
+</body>
+</html>
